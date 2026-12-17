@@ -10,9 +10,9 @@ import {
 
 const team = [
   {
-    name: "Diogo Silas",
+    name: "Diogo Woolley",
     role: "Administrativo | Desenvolvimento",
-    initials: "DS",
+    initials: "DW",
   },
   {
     name: "Nicolas Natário",
